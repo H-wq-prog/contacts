@@ -17,5 +17,6 @@ const ContactSchema = new mongoose.Schema({
 }, { timestamps: true })
 
 
-const Contact = mongoose.model("Todo", ContactSchema)
+const Contact = mongoose.model("contact", ContactSchema)
+
 module.exports = ContactSchema;
